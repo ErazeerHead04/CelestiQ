@@ -1,4 +1,4 @@
-# NASA Space Data ETL Pipeline with AI Enrichment
+# CelesticQ: NASA Space Data ETL Pipeline with AI Enrichment
 
 ## Project Overview
 
@@ -169,5 +169,6 @@ project-name/
 
 
 ## License
+
 
 Educational project - NYU Stern 'Projects in Programming and Artificial Intelligence' course.
